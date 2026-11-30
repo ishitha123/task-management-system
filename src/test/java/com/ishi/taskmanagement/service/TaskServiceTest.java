@@ -1,6 +1,11 @@
+package com.ishi.taskmanagement.service;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
-
+import com.ishi.taskmanagement.model.Task;
+import com.ishi.taskmanagement.model.User;
+import com.ishi.taskmanagement.model.Project;
+import com.ishi.taskmanagement.model.TaskStatus;
+import com.ishi.taskmanagement.repository.*;
 public class TaskServiceTest {
     @Test
     public void createTaskNullTitle(){

@@ -1,7 +1,8 @@
+package com.ishi.taskmanagement.repository;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 import java.util.HashMap;
-
+import com.ishi.taskmanagement.model.User;
 public class UserRepositoryTest {
     @Test
     public void saveUserSuccessfully(){

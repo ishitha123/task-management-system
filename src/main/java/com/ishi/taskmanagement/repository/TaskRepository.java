@@ -1,5 +1,6 @@
+package com.ishi.taskmanagement.repository;
 import java.util.HashMap;
-
+import com.ishi.taskmanagement.model.Task;
 public class TaskRepository {
     private final HashMap<Integer, Task> repository;
 

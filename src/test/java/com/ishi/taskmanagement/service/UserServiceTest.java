@@ -1,12 +1,14 @@
+package com.ishi.taskmanagement.service;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
-
+import com.ishi.taskmanagement.model.User;
+import com.ishi.taskmanagement.repository.*;
 public class UserServiceTest {
     @Test
     public void constructorThrowsIllegalArgumentException(){
         UserRepository u = null;
         assertThrows(IllegalArgumentException.class, () -> {
-            UserService serv = new UserService(u);
+            new UserService(u);
         });
     }
     @Test

@@ -1,8 +1,11 @@
+package com.ishi.taskmanagement.repository;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 import java.util.HashMap;
 import java.util.Map;
-
+import com.ishi.taskmanagement.model.Task;
+import com.ishi.taskmanagement.model.Project;
+import com.ishi.taskmanagement.model.User;
 public class TaskRepositoryTest {
     @Test
     public void saveNullTask() {
