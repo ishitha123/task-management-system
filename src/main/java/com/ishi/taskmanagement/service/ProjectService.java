@@ -1,4 +1,7 @@
+package com.ishi.taskmanagement.service;
 import java.util.HashMap;
+import com.ishi.taskmanagement.model.Project;
+import com.ishi.taskmanagement.repository.*;
 public class ProjectService {
     private final ProjectRepository repository;
 

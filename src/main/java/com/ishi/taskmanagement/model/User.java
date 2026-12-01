@@ -1,40 +1,42 @@
+package com.ishi.taskmanagement.model;
 import java.util.Objects;
-public class Project {
+
+public class User{
     private int id;
     private static int nextId = 1;
     private String name;
-    private String description;
+    private String email;
 
-    public Project(String name, String description) throws IllegalArgumentException{
+    public User(String name, String email) throws IllegalArgumentException{
         if(name==null || name.isBlank()){
             throw new IllegalArgumentException("Name cannot be null or blank.");
         }
-        this.name = name;
-        this.description = description;
+        if(email==null || email.isBlank()){
+            throw new IllegalArgumentException("Email cannot be null or blank.");
+        }
         id = nextId++;
-    }
-    public void editDescription(String d){
-        description = d;
+        this.name = name;
+        this.email = email;
     }
     public String getName(){
         return name;
     }
-    public String getDescription(){
-        return description;
+    public String getEmail(){
+        return email;
     }
     public int getId(){
         return id;
     }
-    @Override
+    @Override 
     public boolean equals(Object o){
         if(this==o){
             return true;
         }
-        if(!(o instanceof Project)){
+        if(!(o instanceof User)){
             return false;
         }
-        Project p = (Project)o;
-        return p.getId()==this.id;
+        User u = (User)o;
+        return u.getId()==this.id;
     }
     @Override 
     public int hashCode(){

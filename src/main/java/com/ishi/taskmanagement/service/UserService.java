@@ -1,3 +1,6 @@
+package com.ishi.taskmanagement.service;
+import com.ishi.taskmanagement.model.User;
+import com.ishi.taskmanagement.repository.*;
 public class UserService {
     private final UserRepository repository;
 

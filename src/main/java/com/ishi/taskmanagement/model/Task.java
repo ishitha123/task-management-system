@@ -1,3 +1,4 @@
+package com.ishi.taskmanagement.model;
 import java.util.Objects;
 
 public class Task {

@@ -1,3 +1,9 @@
+package com.ishi.taskmanagement.service;
+import com.ishi.taskmanagement.model.Task;
+import com.ishi.taskmanagement.model.Project;
+import com.ishi.taskmanagement.model.User;
+import com.ishi.taskmanagement.model.TaskStatus;
+import com.ishi.taskmanagement.repository.*;
 public class TaskService {
     private final TaskRepository repository;
     private final UserRepository userRepo;
